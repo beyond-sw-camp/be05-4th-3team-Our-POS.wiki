@@ -17,7 +17,7 @@
 
 <img width="525" alt="스크린샷 2024-05-07 오후 3 10 59" src="https://github.com/beyond-sw-camp/be05-4th-3team-Our-POS/assets/155698895/b777c1d0-bbff-41a9-b68b-4b04042f31fa">
 
-### Git Push Slack 알림(Jenkins의 Slakc PlugIn 기능 사용)
+### Git Push Slack 알림(Jenkins의 Slack PlugIn 기능 사용)
 
 <img width="405" alt="스크린샷 2024-05-07 오후 3 08 14" src="https://github.com/beyond-sw-camp/be05-4th-3team-Our-POS/assets/155698895/a05b9626-a6a4-4446-8cc8-2adeef8cbda3">
 
