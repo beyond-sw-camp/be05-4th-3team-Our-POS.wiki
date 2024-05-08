@@ -57,7 +57,7 @@
 ### 젠킨스에 의하여 docker-compose up 명령 실행됨
 <img width="469" alt="스크린샷 2024-05-07 오후 3 24 49" src="https://github.com/beyond-sw-camp/be05-4th-3team-Our-POS/assets/155698895/319b9114-72b8-4975-9bda-8fed3adee158">
 
-### 젠킨스 서버에서 빌드된 Spring 이미지와 docker hub에서 가져온 maria db 이미지를 docker-compose를 통해서 실행
+### 젠킨스 서버에서 빌드된 Spring 이미지와 docker hub에서 가져온 maria db 이미지를 docker-compose를 통해서 실행 -> 각각의 컨테이너 생성
 ![image](https://github.com/beyond-sw-camp/be05-4th-3team-Our-POS/assets/155698895/5bda2e75-4caf-493f-b07b-32cbfbb0198a)
 
 ### docker-compose up한 결과 Spring 애플리케이션 서버에서 Spring,db 이미지가 조회됨
