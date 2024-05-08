@@ -28,7 +28,7 @@
 <img width="339" alt="스크린샷 2024-05-07 오후 3 09 00" src="https://github.com/beyond-sw-camp/be05-4th-3team-Our-POS/assets/155698895/cae23554-75f2-4015-a5c8-72163af44385">
 
 ### Spring Application의 Gradle PlugIn을 이용하여 클린 -> 빌드 -> 테스트 진행
-### JUnit 단위 테스트가 작성되어 있음, 테스트  실패 시 슬랙 알림 발송 
+### Spring Application 내에 JUnit 단위 테스트가 작성되어 있음 테스트  실패 시 슬랙 알림 발송 
 <img width="1089" alt="스크린샷 2024-05-07 오후 3 09 29" src="https://github.com/beyond-sw-camp/be05-4th-3team-Our-POS/assets/155698895/ded9599a-7707-4fb2-9e8f-a8716c932452">
 
 ### Dockerfile을 이용한 Docker Image build
